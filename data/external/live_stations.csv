@@ -58,15 +58,15 @@ site_5601,"Rajendra Nagar, Bareilly - UPPCB",Bareilly,Uttar Pradesh,79.42963708,
 site_5670,"Meher Colony, Baripada - OSPCB",Baripada,Odisha,86.728318,21.941841,True
 site_5714,"Railway Colony, Barmer - RSPCB",Barmer,Rajasthan,71.393989,25.747299,True
 site_5959,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,West Bengal,88.3617589,22.7605581,True
-site_6071,"Bir, Beed - MPCB",Beed,Maharashtra,75.753873,18.988474,True
 site_5540,"Lohiyanagar, Begusarai - BSPCB",Begusarai,Bihar,86.13886079,25.42742023,True
 site_5804,"CBD Belapur, Belapur - MPCB",Belapur,Maharashtra,73.0406721,19.0243902,True
 site_5432,"Ramteerth Nagar, Belgaum - KSPCB",Belgaum,Karnataka,74.541751,15.888653,True
 site_162,"BTM Layout, Bengaluru - CPCB",Bengaluru,Karnataka,77.5950804,12.9135218,True
 site_1553,"Bapuji Nagar, Bengaluru - KSPCB",Bengaluru,Karnataka,77.539784,12.951913,True
-site_165,"City Railway Station, Bengaluru - KSPCB",Bengaluru,Karnataka,77.5660749,12.9756843,True
 site_1554,"Hebbal, Bengaluru - KSPCB",Bengaluru,Karnataka,77.585901,13.029152,True
+site_1555,"Hombegowda Nagar, Bengaluru - KSPCB",Bengaluru,Karnataka,77.5901,12.938539,True
 site_1556,"Jayanagar 5th Block, Bengaluru - KSPCB",Bengaluru,Karnataka,77.584908,12.920984,True
+site_5729,"Jigani, Bengaluru - KSPCB",Bengaluru,Karnataka,77.6299145,12.7816279,True
 site_5686,"Shivapura_Peenya, Bengaluru - KSPCB",Bengaluru,Karnataka,77.5080115,13.0246342,True
 site_1558,"Silk Board, Bengaluru - KSPCB",Bengaluru,Karnataka,77.622813,12.917348,True
 site_5476,"Kamalnath Nagar, Bettiah - BSPCB",Bettiah,Bihar,84.51954,26.80365,True
@@ -101,6 +101,7 @@ site_5999,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",Byrnihat,Meghalaya,91
 site_5124,"Urban, Chamarajanagar - KSPCB",Chamarajanagar,Karnataka,76.55521,11.55358,True
 site_5491,"Sector 22, Chandigarh - CPCC",Chandigarh,Chandigarh,76.775714,30.735567,True
 site_5127,"Sector-25, Chandigarh - CPCC",Chandigarh,Chandigarh,76.762879,30.751462,True
+site_5582,"Sector-53, Chandigarh - CPCC",Chandigarh,Chandigarh,76.738637,30.719859,True
 site_271,"Chauhan Colony, Chandrapur - MPCB",Chandrapur,Maharashtra,79.298714,19.9629,True
 site_295,"MIDC Khutala, Chandrapur - MPCB",Chandrapur,Maharashtra,79.2337086,19.9775302,True
 site_5339,"Mini Secretariat, Charkhi Dadri - HSPCB",Charkhi Dadri,Haryana,76.270653,28.593883,True
@@ -260,7 +261,6 @@ site_262,"Central University, Hyderabad - TSPCB",Hyderabad,Telangana,78.334361,1
 site_5596,"ECIL Kapra, Hyderabad - TSPCB",Hyderabad,Telangana,78.566959,17.470431,True
 site_251,"ICRISAT Patancheru, Hyderabad - TSPCB",Hyderabad,Telangana,78.278777,17.5184,True
 site_275,"IDA Pashamylaram, Hyderabad - TSPCB",Hyderabad,Telangana,78.218939,17.5316895,True
-site_5597,"IITH Kandi, Hyderabad - TSPCB",Hyderabad,Telangana,78.126199,17.585705,True
 site_5604,"Kokapet, Hyderabad - TSPCB",Hyderabad,Telangana,78.339194,17.393559,True
 site_5599,"Kompally Municipal Office, Hyderabad - TSPCB",Hyderabad,Telangana,78.486949,17.544899,True
 site_5600,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",Hyderabad,Telangana,78.569354,17.429398,True
@@ -353,7 +353,6 @@ site_5460,"B R Ambedkar University, Lucknow - UPPCB",Lucknow,Uttar Pradesh,80.92
 site_5128,"Gomti Nagar, Lucknow - UPPCB",Lucknow,Uttar Pradesh,81.005119,26.86812,True
 site_272,"Kendriya Vidyalaya, Lucknow - CPCB",Lucknow,Uttar Pradesh,80.948222,26.906111,True
 site_5462,"Kukrail Picnic Spot-1, Lucknow - UPPCB",Lucknow,Uttar Pradesh,80.98579,26.90723,True
-site_277,"Lalbagh, Lucknow - CPCB",Lucknow,Uttar Pradesh,80.9365541,26.8458805,True
 site_297,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,Uttar Pradesh,80.8917361,26.83399722,True
 site_253,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,Punjab,75.8086,30.9028,True
 site_6085,"Srinivas Nagar Colony, Machilipatnam - APPCB",Machilipatnam,Andhra Pradesh,81.13219,16.186555,True
@@ -388,7 +387,6 @@ site_5478,"Gandak Colony, Motihari - BSPCB",Motihari,Bihar,84.90051,26.63086,Tru
 site_5392,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,Maharashtra,72.84643,19.053536,True
 site_5810,"Bandra Kurla Complex, Mumbai - MPCB",Mumbai,Maharashtra,72.862131,19.065931,True
 site_5400,"Borivali East, Mumbai - IITM",Mumbai,Maharashtra,72.86895,19.23241,True
-site_5113,"Borivali East, Mumbai - MPCB",Mumbai,Maharashtra,72.8658113,19.2243333,True
 site_5960,"Byculla, Mumbai - BMC",Mumbai,Maharashtra,72.838,18.9767,True
 site_5399,"Chakala-Andheri East, Mumbai - IITM",Mumbai,Maharashtra,72.86084,19.11074,True
 site_5811,"Chembur, Mumbai - MPCB",Mumbai,Maharashtra,72.8954371,19.0364585,True
@@ -402,7 +400,6 @@ site_5104,"Kurla, Mumbai - MPCB",Mumbai,Maharashtra,72.8888,19.0863,True
 site_5402,"Malad West, Mumbai - IITM",Mumbai,Maharashtra,72.82204,19.19709,True
 site_5394,"Mazgaon, Mumbai - IITM",Mumbai,Maharashtra,72.84214,18.96702,True
 site_5807,"Mindspace-Malad West, Mumbai - MPCB",Mumbai,Maharashtra,72.8304069,19.1878657,True
-site_5413,"Mulund West, Mumbai - MPCB",Mumbai,Maharashtra,72.9419,19.175,True
 site_5398,"Navy Nagar-Colaba, Mumbai - IITM",Mumbai,Maharashtra,72.81332,18.897756,True
 site_5112,"Powai, Mumbai - MPCB",Mumbai,Maharashtra,72.915056,19.1375,True
 site_5963,"Sewri, Mumbai - BMC",Mumbai,Maharashtra,72.85673,19.000084,True
@@ -432,7 +429,6 @@ site_5782,"Hirawadi, Nashik - MPCB",Nashik,Maharashtra,73.813844,20.021503,True
 site_5781,"MIDC Ambad, Nashik - MPCB",Nashik,Maharashtra,73.73148,19.95022,True
 site_5779,"Pandav Nagari, Nashik - MPCB",Nashik,Maharashtra,73.7788008,19.9591346,True
 site_5805,"Kopripada-Vashi, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,73.014232,19.090337,True
-site_5114,"Mahape, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,73.008978,19.1135051,True
 site_5103,"Nerul, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,73.01662,19.008751,True
 site_5815,"Sanpada, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,73.0151367,19.0575752,True
 site_5799,"Sector-2E Kalamboli, Navi Mumbai - MPCB",Navi Mumbai,Maharashtra,73.10297,19.02579,True
@@ -499,7 +495,6 @@ site_5718,"Dhoinda, Rajsamand - RSPCB",Rajsamand,Rajasthan,73.883502,25.03636,Tr
 site_5255,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara,Karnataka,77.298051,12.733409,True
 site_100444,"Jandaha Magrahi, Ramgarh-BSPCB",Ramgarh,Bihar,83.6062017,25.3279034,True
 site_5042,"Shasthri Nagar, Ratlam - IPCA Lab",Ratlam,Madhya Pradesh,75.045981,23.331731,True
-site_5703,"Shivaji Nagar, Rishikesh - UKPCB",Rishikesh,Uttarakhand,78.2859547,30.075911,True
 site_147,"MD University, Rohtak - HSPCB",Rohtak,Haryana,76.37138,28.52123,True
 site_5687,"Fertilizer Township, Rourkela - OSPCB",Rourkela,Odisha,84.86277778,22.18972222,True
 site_5675,"Raghunathpali, Rourkela - OSPCB",Rourkela,Odisha,84.809444,22.220833,True
