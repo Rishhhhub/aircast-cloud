@@ -1,16 +1,17 @@
 station_id,station_name,city,state,lon,lat,is_live
+site_5587,"Bardowali, Agartala - Tripura SPCB",Agartala,Tripura,91.2726974,23.8175497,True
 site_5464,"Manoharpur, Agra - UPPCB",Agra,Uttar Pradesh,78.01936,27.23711,True
 site_5482,"Rohta, Agra - UPPCB",Agra,Uttar Pradesh,78.000111,27.106972,True
 site_307,"Sanjay Palace, Agra - UPPCB",Agra,Uttar Pradesh,78.00598056,27.19865833,True
 site_5465,"Sector-3B Avas Vikas Colony, Agra - UPPCB",Agra,Uttar Pradesh,77.96237,27.19412,True
 site_5501,"Shahjahan Garden, Agra - UPPCB",Agra,Uttar Pradesh,78.03582,27.169338,True
 site_5463,"Shastripuram, Agra - UPPCB",Agra,Uttar Pradesh,77.92066,27.19862,True
-site_5453,"Chandkheda, Ahmedabad - IITM",Ahmedabad,Gujarat,72.574648,23.107969,True
 site_5450,"Gyaspur, Ahmedabad - IITM",Ahmedabad,Gujarat,72.553024,22.977134,True
 site_308,"Maninagar, Ahmedabad - GPCB",Ahmedabad,Gujarat,72.591912,23.002657,True
 site_5452,"Raikhad, Ahmedabad - IITM",Ahmedabad,Gujarat,72.579261,23.020509,True
 site_5451,"Rakhial, Ahmedabad - IITM",Ahmedabad,Gujarat,72.625775,23.016834,True
 site_5454,"SAC ISRO Bopal, Ahmedabad - IITM",Ahmedabad,Gujarat,72.456691,23.041137,True
+site_5455,"SAC ISRO Satellite, Ahmedabad - IITM",Ahmedabad,Gujarat,72.515201,23.023389,True
 site_5785,"Tarakpur, Ahmednagar - MPCB",Ahmednagar,Maharashtra,74.73339,19.10122,True
 site_5346,"Sikulpuikawn, Aizawl - Mizoram PCB",Aizawl,Mizoram,92.7192841,23.7176342,True
 site_1392,"Civil Lines,  Ajmer - RSPCB",Ajmer,Rajasthan,74.646594,26.470859,True
@@ -25,6 +26,7 @@ site_5787,"Shri Shivaji Science College, Amravati - MPCB",Amravati,Maharashtra,7
 site_256,"Golden Temple, Amritsar - PPCB",Amritsar,Punjab,74.876512,31.62,True
 site_5632,"Gulzarpet, Anantapur - APPCB",Anantapur,Andhra Pradesh,77.593027,14.675886,True
 site_5939,"Hakimapada, Angul - OSPCB",Angul,Odisha,85.104082,20.832874,True
+site_5065,"GIDC, Ankleshwar - GPCB",Ankleshwar,Gujarat,73.010555,21.613267,True
 site_100406,"ATP Colony, Anpara - UPPCB",Anpara,Uttar Pradesh,82.775274,24.206626,True
 site_5539,"Kharahiya Basti, Araria - BSPCB",Araria,Bihar,87.454184,26.146529,True
 site_5538,"New DM Office, Arrah - BSPCB",Arrah,Bihar,84.663264,25.5626095,True
@@ -38,7 +40,6 @@ site_198,"More Chowk Waluj, Aurangabad - MPCB",Aurangabad,Maharashtra,75.244448,
 site_5789,"Rachnakar Colony, Aurangabad - MPCB",Aurangabad,Maharashtra,75.321188,19.863756,True
 site_5586,"HIMUDA Complex Phase-1, Baddi - HPPCB",Baddi,Himachal Pradesh,76.801991,30.943887,True
 site_5798,"Katrap, Badlapur - MPCB",Badlapur,Maharashtra,73.23409,19.16485,True
-site_5264,"Vidayagiri, Bagalkot - KSPCB",Bagalkot,Karnataka,75.659694,16.172806,True
 site_5585,"Sardar Patel Inter College, Baghpat - UPPCB",Baghpat,Uttar Pradesh,77.278761,28.964949,True
 site_5045,"Arya Nagar, Bahadurgarh - HSPCB",Bahadurgarh,Haryana,76.9254,28.6701,True
 site_5937,"Kalidaspur, Balasore - OSPCB",Balasore,Odisha,86.89088,21.51161,True
@@ -50,6 +51,7 @@ site_100400,"Nagar Palika Parishad, Baraut - UPPCB",Baraut,Uttar Pradesh,77.2623
 site_5938,"Forest Office, Barbil - OSPCB",Barbil,Odisha,85.3945546,22.1166054,True
 site_5628,"Civil Lines, Bareilly - UPPCB",Bareilly,Uttar Pradesh,79.414455,28.359581,True
 site_5601,"Rajendra Nagar, Bareilly - UPPCB",Bareilly,Uttar Pradesh,79.42963708,28.38910936,True
+site_5670,"Meher Colony, Baripada - OSPCB",Baripada,Odisha,86.728318,21.941841,True
 site_5714,"Railway Colony, Barmer - RSPCB",Barmer,Rajasthan,71.393989,25.747299,True
 site_5959,"SVSPA Campus, Barrackpore - WBPCB",Barrackpore,West Bengal,88.3617589,22.7605581,True
 site_1549,"Hardev Nagar, Bathinda - PPCB",Bathinda,Punjab,74.907758,30.233011,True
@@ -80,6 +82,7 @@ site_5708,"Idgah Hills, Bhopal - MPPCB",Bhopal,Madhya Pradesh,77.381568,23.26475
 site_5650,"Paryavaran Parisar, Bhopal - MPPCB",Bhopal,Madhya Pradesh,77.425409,23.210494,True
 site_5247,"T T Nagar, Bhopal - MPPCB",Bhopal,Madhya Pradesh,77.400574,23.233584,True
 site_5940,"Lingraj Mandir, Bhubaneswar - OSPCB",Bhubaneswar,Odisha,85.836784,20.24079,True
+site_5481,"D M Colony, Bihar Sharif - BSPCB",Bihar Sharif,Bihar,85.51496,25.204762,True
 site_5696,"MM Ground, Bikaner - RSPCB",Bikaner,Rajasthan,73.292658,28.018792,True
 site_5503,"Mangala, Bilaspur - NTPC",Bilaspur,Chhattisgarh,82.13737,22.08815,True
 site_5673,"Tata Township, Bileipada - OSPCB",Bileipada,Odisha,85.47409613,22.06156703,True
@@ -102,7 +105,9 @@ site_5365,"Kodungaiyur, Chennai - TNPCB",Chennai,Tamil Nadu,80.2642,13.1278,True
 site_5092,"Manali Village, Chennai - TNPCB",Chennai,Tamil Nadu,80.2584,13.1662,True
 site_306,"Manali, Chennai - CPCB",Chennai,Tamil Nadu,80.26285,13.164544,True
 site_5363,"Perungudi, Chennai - TNPCB",Chennai,Tamil Nadu,80.2357,12.9533,True
+site_5364,"Royapuram, Chennai - TNPCB",Chennai,Tamil Nadu,80.2909,13.1036,True
 site_288,"Velachery Res. Area, Chennai - CPCB",Chennai,Tamil Nadu,80.2398125,13.0052189,True
+site_5689,"Nawapara SECL Colony, Chhal - CECB",Chhal,Chhattisgarh,83.140608,22.118125,True
 site_5545,"Darshan Nagar, Chhapra - BSPCB",Chhapra,Bihar,84.7446768,25.7808257,True
 site_5265,"Kalyana Nagara, Chikkamagaluru - KSPCB",Chikkamagaluru,Karnataka,75.797056,13.328028,True
 site_5665,"Gangineni Cheruvu, Chittoor - APPCB",Chittoor,Andhra Pradesh,79.097889,13.20488,True
@@ -113,7 +118,6 @@ site_5941,"CDA Area, Cuttack - OSPCB",Cuttack,Odisha,85.84768,20.48891,True
 site_5040,"Shrivastav Colony, Damoh - MPPCB",Damoh,Madhya Pradesh,79.446246,23.81748678,True
 site_5477,"Town Hall - Lal Bagh, Darbhanga - BSPCB",Darbhanga,Bihar,85.902825,26.112777,True
 site_5713,"Khatikan Mohalla, Dausa - RSPCB",Dausa,Rajasthan,76.334753,26.895552,True
-site_100435,"Shyopura, Deeg-RSPCB",Deeg,Rajasthan,77.30081,27.46701,True
 site_5594,"Doon University, Dehradun - UKPCB",Dehradun,Uttarakhand,78.044167,30.269444,True
 site_5024,"Alipur, Delhi - DPCC",Delhi,Delhi,77.15301,28.815329,True
 site_301,"Anand Vihar, Delhi - DPCC",Delhi,Delhi,77.315809,28.647622,True
@@ -185,11 +189,11 @@ site_5850,"Bhoiwada, Dungarpur - RSPCB",Dungarpur,Rajasthan,73.714926,23.837789,
 site_6008,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",Durgapur,West Bengal,87.306843,23.567923,True
 site_5983,"PCBL Residential Complex, Durgapur - WBPCB",Durgapur,West Bengal,87.35444,23.508764,True
 site_299,"Womens College_City Center, Durgapur - WBPCB",Durgapur,West Bengal,87.300496,23.549395,True
+site_5105,"Udyogamandal, Eloor - Kerala PCB",Eloor,Kerala,76.302765,10.073232,True
 site_6086,"District Court, Eluru - APPCB",Eluru,Andhra Pradesh,81.092095,16.711754,True
 site_5340,"New Industrial Town, Faridabad - HSPCB",Faridabad,Haryana,77.30059,28.39072,True
 site_5342,"Sector 11, Faridabad - HSPCB",Faridabad,Haryana,77.315741,28.376058,True
 site_5341,"Sector 30, Faridabad - HSPCB",Faridabad,Haryana,77.3217,28.4417,True
-site_5054,"Huda Sector, Fatehabad - HSPCB",Fatehabad,Haryana,75.467934,29.503664,True
 site_6096,"Dadupura, Fatehpur Sikri - UPPCB",Fatehpur Sikri,Uttar Pradesh,77.671335,27.097694,True
 site_5480,"Nagla Bhau, Firozabad - UPPCB",Firozabad,Uttar Pradesh,78.37696,27.168897,True
 site_5584,"Vibhab Nagar, Firozabad - UPPCB",Firozabad,Uttar Pradesh,78.3953,27.1594,True
@@ -198,9 +202,11 @@ site_5458,"GIFT City, Gandhinagar - IITM",Gandhinagar,Gujarat,72.677768,23.16379
 site_5457,"IIPHG Lekawada, Gandhinagar - IITM",Gandhinagar,Gujarat,72.68994,23.243639,True
 site_5066,"Sector-10, Gandhinagar - GPCB",Gandhinagar,Gujarat,72.654328,23.221714,True
 site_5590,"Zero Point GICI, Gangtok - SSPCB",Gangtok,Sikkim,88.614099,27.33853,True
+site_159,"Collectorate, Gaya - BSPCB",Gaya,Bihar,84.9994,24.7955,True
 site_5548,"Kareemganj, Gaya - BSPCB",Gaya,Bihar,84.992416,24.792403,True
 site_5338,"SFTI Kusdihra, Gaya - BSPCB",Gaya,Bihar,84.982348,24.762518,True
 site_100438,"Dasna Dehat, Ghaziabad-UPPCB",Ghaziabad,Uttar Pradesh,77.536291,28.684514,True
+site_100455,"Duhai, Ghaziabad-UPPCB",Ghaziabad,Uttar Pradesh,77.483698,28.738313,True
 site_6088,"Govindpuram, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,77.494705,28.694528,True
 site_5082,"Indirapuram, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,77.358075,28.646233,True
 site_5083,"Loni, Ghaziabad - UPPCB",Ghaziabad,Uttar Pradesh,77.278792,28.757294,True
@@ -342,6 +348,7 @@ site_277,"Lalbagh, Lucknow - CPCB",Lucknow,Uttar Pradesh,80.9365541,26.8458805,T
 site_297,"Talkatora District Industries Center, Lucknow - CPCB",Lucknow,Uttar Pradesh,80.8917361,26.83399722,True
 site_253,"Punjab Agricultural University, Ludhiana - PPCB",Ludhiana,Punjab,75.8086,30.9028,True
 site_6085,"Srinivas Nagar Colony, Machilipatnam - APPCB",Machilipatnam,Andhra Pradesh,81.13219,16.186555,True
+site_100420,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",Madhubani,Bihar,86.073658,26.336563,True
 site_5391,"Stuart Hill, Madikeri - KSPCB",Madikeri,Karnataka,75.73505,12.415911,True
 site_5783,"Kamble Tarf Birwadi, Mahad - MPCB",Mahad,Maharashtra,73.4783687,18.1023399,True
 site_5068,"Sahilara, Maihar - KJS Cements",Maihar,Madhya Pradesh,80.7231783,24.2613009,True
@@ -372,7 +379,6 @@ site_5478,"Gandak Colony, Motihari - BSPCB",Motihari,Bihar,84.90051,26.63086,Tru
 site_5392,"Bandra Kurla Complex, Mumbai - IITM",Mumbai,Maharashtra,72.84643,19.053536,True
 site_5810,"Bandra Kurla Complex, Mumbai - MPCB",Mumbai,Maharashtra,72.862131,19.065931,True
 site_5400,"Borivali East, Mumbai - IITM",Mumbai,Maharashtra,72.86895,19.23241,True
-site_5113,"Borivali East, Mumbai - MPCB",Mumbai,Maharashtra,72.8658113,19.2243333,True
 site_5960,"Byculla, Mumbai - BMC",Mumbai,Maharashtra,72.838,18.9767,True
 site_5399,"Chakala-Andheri East, Mumbai - IITM",Mumbai,Maharashtra,72.86084,19.11074,True
 site_5811,"Chembur, Mumbai - MPCB",Mumbai,Maharashtra,72.8954371,19.0364585,True
@@ -390,6 +396,7 @@ site_5413,"Mulund West, Mumbai - MPCB",Mumbai,Maharashtra,72.9419,19.175,True
 site_5398,"Navy Nagar-Colaba, Mumbai - IITM",Mumbai,Maharashtra,72.81332,18.897756,True
 site_5112,"Powai, Mumbai - MPCB",Mumbai,Maharashtra,72.915056,19.1375,True
 site_5963,"Sewri, Mumbai - BMC",Mumbai,Maharashtra,72.85673,19.000084,True
+site_5961,"Shivaji Nagar, Mumbai - BMC",Mumbai,Maharashtra,72.923356,19.060498,True
 site_5403,"Siddharth Nagar-Worli, Mumbai - IITM",Mumbai,Maharashtra,72.813993,19.000083,True
 site_5119,"Sion, Mumbai - MPCB",Mumbai,Maharashtra,72.8746,19.047,True
 site_5115,"Worli, Mumbai - MPCB",Mumbai,Maharashtra,72.8128113,18.9936162,True
@@ -408,6 +415,8 @@ site_303,"Opp GPO Civil Lines, Nagpur - MPCB",Nagpur,Maharashtra,79.0517531,21.1
 site_5793,"Ram Nagar, Nagpur - MPCB",Nagpur,Maharashtra,79.048912,21.143383,True
 site_5668,"Bata Chowk, Nalbari - PCBA",Nalbari,Assam,91.439057,26.446912,True
 site_5795,"Sneh Nagar, Nanded - MPCB",Nanded,Maharashtra,77.296291,19.173852,True
+site_5274,"GIDC, Nandesari - Nandesari Ind. Association",Nandesari,Gujarat,73.097923,22.410802,True
+site_5053,"Shastri Nagar, Narnaul - HSPCB",Narnaul,Haryana,76.113115,28.060249,True
 site_304,"Gangapur Road, Nashik - MPCB",Nashik,Maharashtra,73.7762427,20.0073285,True
 site_5782,"Hirawadi, Nashik - MPCB",Nashik,Maharashtra,73.813844,20.021503,True
 site_5781,"MIDC Ambad, Nashik - MPCB",Nashik,Maharashtra,73.73148,19.95022,True
@@ -433,12 +442,14 @@ site_100396,"Jakrama Nagar, Ongole - APPCB",Ongole,Andhra Pradesh,80.046599,15.4
 site_1395,"Indira Colony Vistar, Pali - RSPCB",Pali,Rajasthan,73.340227,25.771061,True
 site_5050,"Shyam Nagar, Palwal - HSPCB",Palwal,Haryana,77.3320667,28.1485564,True
 site_6011,"Amity University, Panchgaon - IITM",Panchgaon,Haryana,76.9143,28.3153,True
+site_161,"Sector-6, Panchkula - HSPCB ",Panchkula,Haryana,76.8531805555555,30.7057778,True
 site_5048,"Sector-18, Panipat - HSPCB",Panipat,Haryana,76.972765,29.432304,True
 site_100403,"Nua Sandhakuda, Paradeep - OSPCB",Paradeep,Odisha,86.665185,20.258828,True
 site_5794,"Masoom Colony, Parbhani - MPCB",Parbhani,Maharashtra,76.761463,19.265594,True
 site_1437,"Model Town, Patiala - PPCB",Patiala,Punjab,76.366642,30.349388,True
 site_5336,"DRM Office Danapur, Patna - BSPCB",Patna,Bihar,85.043586,25.586562,True
 site_5335,"Govt. High School Shikarpur, Patna - BSPCB",Patna,Bihar,85.227158,25.592539,True
+site_157,"IGSC Planetarium Complex, Patna - BSPCB",Patna,Bihar,85.132568,25.610369,True
 site_5261,"Muradpur, Patna - BSPCB",Patna,Bihar,85.147382,25.619651,True
 site_5262,"Rajbansi Nagar, Patna - BSPCB",Patna,Bihar,85.113666,25.599486,True
 site_5263,"Samanpura, Patna - BSPCB",Patna,Bihar,85.085624,25.596727,True
@@ -458,11 +469,13 @@ site_5484,"Nagar Nigam, Prayagraj - UPPCB",Prayagraj,Uttar Pradesh,81.82735986,2
 site_5423,"Jawahar Nagar, Puducherry - PPCC",Puducherry,Puducherry,79.8027,11.9309,True
 site_6012,"Dhankawadi, Pune - IITM",Pune,Maharashtra,73.852193,18.459883,True
 site_5407,"Hadapsar, Pune - IITM",Pune,Maharashtra,73.927532,18.501793,True
+site_5766,"Katraj Dairy, Pune - MPCB",Pune,Maharashtra,73.854155,18.45445,True
 site_5404,"Mhada Colony, Pune - IITM",Pune,Maharashtra,73.927715,18.57304,True
 site_5996,"Panchawati_Pashan, Pune - IITM",Pune,Maharashtra,73.805454,18.536457,True
 site_5409,"Revenue Colony-Shivajinagar, Pune - IITM",Pune,Maharashtra,73.849598,18.530085,True
 site_5767,"Savitribai Phule Pune University, Pune - MPCB",Pune,Maharashtra,73.826908,18.547056,True
 site_5549,"Mariam Nagar, Purnia - BSPCB",Purnia,Bihar,87.117468,25.366336,True
+site_6069," Indira Nagar, Raebareli - NTPC Unchahar",Raebareli,Uttar Pradesh,81.245571,26.207781,True
 site_100386,"Anand Nagar, Raebareli - UPPCB",Raebareli,Uttar Pradesh,81.237648,26.219512,True
 site_5652,"AIIMS, Raipur - CECB",Raipur,Chhattisgarh,81.578979,21.258815,True
 site_5655,"Bhatagaon New ISBT, Raipur - CECB",Raipur,Chhattisgarh,81.630094,21.219665,True
@@ -470,6 +483,7 @@ site_5654,"Krishak Nagar, Raipur - CECB",Raipur,Chhattisgarh,81.705301,21.237755
 site_5653,"Siltara Phase-II, Raipur - CECB",Raipur,Chhattisgarh,81.664929,21.371751,True
 site_5672,"Divisional Forest Office, Rairangpur - OSPCB",Rairangpur,Odisha,86.174829,22.265816,True
 site_1399,"Anand Kala Kshetram, Rajamahendravaram - APPCB",Rajamahendravaram,Andhra Pradesh,81.7363176,16.9872867,True
+site_5489,"Dangi Tola, Rajgir - BSPCB",Rajgir,Bihar,85.41948,25.0328,True
 site_6068,"Mavdi, Rajkot - Nexteng Enviro ",Rajkot,Gujarat,70.776774,22.248853,True
 site_5718,"Dhoinda, Rajsamand - RSPCB",Rajsamand,Rajasthan,73.883502,25.03636,True
 site_5255,"Vijay Nagar, Ramanagara - KSPCB",Ramanagara,Karnataka,77.298051,12.733409,True
@@ -483,7 +497,6 @@ site_5688,"Sector-2, Rourkela - OSPCB",Rourkela,Odisha,84.88111111,22.245,True
 site_5662,"Civil Lines, Sagar - MPPCB",Sagar,Madhya Pradesh,78.759431,23.838586,True
 site_5269,"Deen Dayal Nagar, Sagar - MPPCB",Sagar,Madhya Pradesh,78.80289321,23.8640158,True
 site_5551,"Police Line, Saharsa - BSPCB",Saharsa,Bihar,86.590325,25.892357,True
-site_5552,"DM Office_Kasipur, Samastipur - BSPCB",Samastipur,Bihar,85.77944,25.859655,True
 site_5774,"Vijay Nagar, Sangli - MPCB",Sangli,Maharashtra,74.3623,16.5038,True
 site_5485,"Dada Peer, Sasaram - BSPCB",Sasaram,Bihar,84.002396,24.952822,True
 site_6075,"Koyana Nagar, Satara - MPCB",Satara,Maharashtra,74.003387,17.696651,True
@@ -501,7 +514,6 @@ site_5705,"Vedhaynath Colony, Sirohi - RSPCB",Sirohi,Rajasthan,72.857549,24.8852
 site_5051,"F-Block, Sirsa - HSPCB",Sirsa,Haryana,75.0158,29.5364,True
 site_100419,"Dumra, Sitamardhi - BSPCB",Sitamarhi,Bihar,85.517364,26.568547,True
 site_5658,"Girls College, Sivasagar - PCBA",Sivasagar,Assam,94.636574,26.987634,True
-site_5553,"Chitragupta Nagar, Siwan - BSPCB",Siwan,Bihar,84.3570427,26.2271665,True
 site_5777,"Dnyaneshwar Nagar, Solapur - MPCB",Solapur,Maharashtra,75.9132495,17.6336264,True
 site_302,"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",Solapur,Maharashtra,75.901173,17.668924,True
 site_5776,"Ratandeep Housing Society, Solapur - MPCB",Solapur,Maharashtra,75.90649,17.65439,True
@@ -514,6 +526,7 @@ site_100449,"Civil Lines, Supaul-BSPCB",Supaul,Bihar,86.633438,26.139288,True
 site_6066,"Katargam, Surat - Nexteng Enviro",Surat,Gujarat,72.834787,21.217779,True
 site_5664,"Science Center, Surat - SMC",Surat,Gujarat,72.795405,21.170046,True
 site_1408,"Talcher Coalfields,Talcher - OSPCB",Talcher,Odisha,85.1707021,20.9360711,True
+site_5677,"Barsua Iron Ore Mines, Tensa - OSPCB",Tensa,Odisha,85.167016,21.869985,True
 site_5797,"Kasarvadavali, Thane - MPCB",Thane,Maharashtra,72.97182,19.26777,True
 site_5800,"Upvan Fort, Thane - MPCB",Thane,Maharashtra,72.957979,19.222279,True
 site_5331,"Kariavattom, Thiruvananthapuram - Kerala PCB",Thiruvananthapuram,Kerala,76.8865,8.5637,True
@@ -529,6 +542,7 @@ site_6063,"Mahashweta Nagar, Ujjain - MPPCB",Ujjain,Madhya Pradesh,75.800225,23.
 site_5812,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",Ulhasnagar,Maharashtra,73.159121,19.235581,True
 site_6083,"Vithalwadi, Ulhasnagar - MPCB",Ulhasnagar,Maharashtra,73.155192,19.2307571,True
 site_6065,"Bapunagar, Vadodara - Nexteng Enviro",Vadodara,Gujarat,73.216285,22.320153,True
+site_5071,"Phase-1 GIDC, Vapi - GPCB",Vapi,Gujarat,72.918013,20.362421,True
 site_273,"Ardhali Bazar, Varanasi - UPPCB",Varanasi,Uttar Pradesh,82.9083074,25.3505986,True
 site_5469,"Bhelupur, Varanasi - UPPCB",Varanasi,Uttar Pradesh,82.996789,25.301778,True
 site_5468,"IESD Banaras Hindu University, Varanasi - UPPCB",Varanasi,Uttar Pradesh,82.995408,25.262326,True
